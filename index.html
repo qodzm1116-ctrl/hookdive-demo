@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>후크다이브 | 첫 화면 시안</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+<!-- 하늘과 바다: 사진을 받기 전까지 쓰는 그림 -->
+<div class="scene" aria-hidden="true">
+  <i class="sun"></i><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i>
+  <div class="sea"></div>
+</div>
+
+<p class="draft">디자인 시안이에요. 실제 홈페이지는 <a href="https://www.hookdive.com/">hookdive.com</a></p>
+<header class="top">
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+    <span class="bars" aria-hidden="true"></span><span>메뉴</span>
+  </button>
+  <a class="logo" href="index.html">HOOK<small>후크다이브</small></a>
+</header>
+
+<main class="hero">
+  <h1>누구나 시작하고,<br>반드시 깊어집니다</h1>
+  <p>같은 숨을 나누는 사람들, 훜</p>
+</main>
+
+<section class="deep" aria-label="바로가기">
+  <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 26C320-8 640 20 900 58s400 50 540 44v18H0z" fill="#1f6fa8" opacity=".55"/>
+    <path d="M0 48C320 10 640 34 900 74s400 40 540 32v14H0z" fill="#17306b"/>
+  </svg>
+  <!-- 프리다이빙 부이와 줄 -->
+  <svg class="buoy" viewBox="0 0 120 300" aria-hidden="true">
+    <path d="M60 60V300" stroke="#fff" stroke-width="2" opacity=".55"/>
+    <path d="M50 150h20M50 210h20M50 270h20" stroke="#d9f23c" stroke-width="4"/>
+    <ellipse cx="60" cy="50" rx="50" ry="22" fill="#e8502f"/>
+    <ellipse cx="60" cy="43" rx="50" ry="20" fill="#ff7350"/>
+    <ellipse cx="60" cy="42" rx="24" ry="9" fill="#17306b"/>
+    <path d="M60 40V4" stroke="#fff" stroke-width="3"/><path d="M62 4l26 9-26 9z" fill="#d9f23c"/>
+  </svg>
+  <nav class="quick">
+    <a class="main" href="https://www.hookdive.com/#booking-section"><b>무료체험 신청</b><span>매주 수요일, 장비는 별도</span></a>
+    <a href="classes.html"><b>강습·상품</b><span>체험부터 마스터까지</span></a>
+    <a href="https://www.hookdive.com/reviews"><b>후기</b><span>수강생 이야기</span></a>
+    <a class="kakao" href="http://pf.kakao.com/_DNjxnn"><b>카톡 문의</b><span>평일 10:00 - 17:00</span></a>
+  </nav>
+  <footer class="info">
+    <p>대표 이정민 <a href="tel:010-5737-7796">010-5737-7796</a></p>
+    <details><summary>사업자 정보</summary>
+      <p>후크다이브 · 사업자등록번호 397-39-01320 · 통신판매업 2025-용인기흥-01784<br>경기도 용인시 기흥구 민속촌로55번길 5-10 202호</p>
+    </details>
+  </footer>
+</section>
+
+<div id="menu" class="menu" hidden>
+  <nav aria-label="전체 메뉴">
+    <a href="classes.html">강습·상품</a>
+    <a href="https://www.hookdive.com/#booking-section">예약 달력</a>
+    <a href="https://www.hookdive.com/reviews">후기</a>
+    <a href="https://www.hookdive.com/logs">투어</a>
+    <a href="https://www.hookdive.com/divelog">다이브로그</a>
+    <a href="https://www.instagram.com/hook_dive/">인스타그램</a>
+  </nav>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
